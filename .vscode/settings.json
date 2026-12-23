@@ -1,3 +1,7 @@
 {
-	"liveServer.settings.port": 5501
+  "liveServer.settings.port": 5501,
+  "liveServer.settings.root": "/dist",
+  "git.postCommitCommand": "push",
+  "[markdown]": { "editor.wordWrap": "on" },
+  "files.exclude": { "**/node_modules": true, "dist": true }
 }

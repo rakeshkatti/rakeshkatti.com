@@ -1,0 +1,12 @@
+<button id="swatch" type="button" aria-expanded="false" aria-label="Choose an accent color" aria-controls="palette"></button>
+<div id="palette" role="group" aria-label="Accent color" hidden>
+  <p>Accent color <span id="chosen"></span></p>
+  <div class="colors">
+    <button type="button" title="Forest" aria-label="Forest" data-color="forest" style="--chip:var(--forest)"></button>
+    <button type="button" title="Ocean" aria-label="Ocean" data-color="ocean" style="--chip:var(--ocean)"></button>
+    <button type="button" title="Clay" aria-label="Clay" data-color="clay" style="--chip:var(--clay)"></button>
+    <button type="button" title="Berry" aria-label="Berry" data-color="berry" style="--chip:var(--berry)"></button>
+    <button type="button" title="Ochre" aria-label="Ochre" data-color="ochre" style="--chip:var(--ochre)"></button>
+  </div>
+  <button type="button" class="random" data-color="shuffle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 4-2 5-4M14 10c2-3 3-4 5-4h2m-3-3 3 3-3 3"/></svg>Shuffle on each visit</button>
+</div>
